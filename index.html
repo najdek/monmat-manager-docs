@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MONMAT-Menedżer-Zamówień-Allegro</title>
+  <meta name="description" content="Internal order management system for MONMAT store, integrated with Allegro REST API.">
+  <style>
+    body {
+      font-family: Georgia, serif;
+      max-width: 680px;
+      margin: 60px auto;
+      padding: 0 20px;
+      color: #222;
+      line-height: 1.7;
+    }
+    h1 { font-size: 1.4rem; margin-bottom: 0.2rem; }
+    h2 { font-size: 1rem; margin-top: 2rem; margin-bottom: 0.5rem; border-bottom: 1px solid #ccc; padding-bottom: 4px; }
+    p, li { font-size: 0.95rem; }
+    ul { padding-left: 1.4rem; }
+    code {
+      font-family: monospace;
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-size: 0.9rem;
+    }
+    .meta { color: #666; font-size: 0.85rem; margin-top: 0.2rem; }
+    footer { margin-top: 3rem; font-size: 0.8rem; color: #999; border-top: 1px solid #eee; padding-top: 1rem; }
+    a { color: #333; }
+  </style>
+</head>
+<body>
+
+<h1>MONMAT-Menedżer-Zamówień-Allegro</h1>
+<p class="meta">Version 1.0.0 &mdash; Internal tool &mdash; <a href="https://monmat.pl">monmat.pl</a></p>
+
+<h2>What is this?</h2>
+<p>
+  This is an internal order management system for one or more Allegro seller accounts
+  operated by the same private individual (primary account: <strong>monmat_pl</strong>).
+  It connects to the <a href="https://developer.allegro.pl">Allegro REST API</a> to synchronize
+  orders, update shipment statuses, and manage product inventory.
+</p>
+<p>
+  The system is operated by a single private seller and is not a commercial product.
+</p>
+
+<h2>User-Agent</h2>
+<p>API requests sent by this application include the following <code>User-Agent</code> header:</p>
+<p><code>MONMAT-Menedżer-Zamówień-Allegro/1.0.0 (+https://najdek.github.io/monmat-manager-docs/)</code></p>
+
+<h2>Scope of Allegro API usage</h2>
+<ul>
+  <li>Reading orders and checkout forms</li>
+  <li>Updating fulfillment status (processing, sent)</li>
+  <li>Reading offer details and product parameters</li>
+  <li>Reading shipment tracking numbers</li>
+  <li>Reading billing and payment operations</li>
+</ul>
+
+<h2>Contact</h2>
+<p>
+  If you are an Allegro administrator and need to reach the owner of this application,
+  please contact: <a href="mailto:allegro@monmat.pl">allegro@monmat.pl</a>
+</p>
+
+<footer>
+  MONMAT-Menedżer-Zamówień-Allegro &mdash; registered application in Allegro Developer Portal
+</footer>
+
+</body>
+</html>
